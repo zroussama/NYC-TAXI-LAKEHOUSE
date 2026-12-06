@@ -89,7 +89,7 @@ Transformation Layer (SQL)
 Analytical Data Model (Dimensional Modeling)
         │
         ▼
-Business Intelligence (Power BI)
+Business Intelligence (Power BI) ```
 
 The initial development and experimentation take place in Google Colab. The architecture will progressively evolve toward PostgreSQL and Microsoft Fabric.
 
