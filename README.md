@@ -90,3 +90,47 @@ Analytical Data Model (Dimensional Modeling)
         │
         ▼
 Business Intelligence (Power BI)
+
+The initial development and experimentation take place in Google Colab. The architecture will progressively evolve toward PostgreSQL and Microsoft Fabric.
+
+## Development Roadmap
+
+Phase 1 — Data Exploration
+[x] Create Google Colab notebook
+[x] Install Hugging Face Datasets, Pandas, and PyArrow
+[x] Load the mobility dataset
+[x] Inspect dataset structure
+[x] Retrieve column names
+[x] Inspect an individual record
+[ ] Inspect the complete schema
+[ ] Calculate null counts using Apache Arrow
+[ ] Investigate missing values and suspicious records
+[ ] Document data-quality findings
+Phase 2 — Data Ingestion Engineering
+[ ] Design a repeatable ingestion workflow
+[ ] Define source metadata and ingestion tracking
+[ ] Implement ingestion logic
+[ ] Validate record counts
+[ ] Implement failure handling
+[ ] Test repeatability and idempotency
+Phase 3 — Data Transformation
+[ ] Define data-quality rules
+[ ] Clean and standardize records
+[ ] Develop SQL transformations
+[ ] Design analytical tables
+[ ] Apply dimensional modelling principles
+Phase 4 — Cloud Data Engineering
+[ ] Explore Microsoft Fabric
+[ ] Implement a Lakehouse
+[ ] Build data pipelines
+[ ] Explore incremental processing
+[ ] Integrate Power BI
+Phase 5 — Analytics
+[ ] Analyze mobility demand
+[ ] Investigate trip duration and distance
+[ ] Explore geographic mobility patterns
+[ ] Build operational performance indicators
+[ ] Develop an interactive analytics dashboard
+
+## Repository Structure
+
